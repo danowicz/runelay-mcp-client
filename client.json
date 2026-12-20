@@ -1,0 +1,16 @@
+{
+  "client_id": "https://danowicz.github.io/runelay-mcp-client/client.json",
+  "client_name": "Runelay",
+  "client_uri": "https://runelay.com",
+  "redirect_uris": [
+    "https://runelay.danowicz.com/v1/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
